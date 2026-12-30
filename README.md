@@ -34,7 +34,7 @@ Use this one to connect the storage to your own redstone. Each of the 24 columns
 Use this one to see the data. Every disc sets three dots of the screen, one above the other. New lines enter at the bottom and push the picture up, so all eight carts play as one long text of 648 lines.
 
 - **Download:** [hard_drive_with_reader.litematic](downloads/hard_drive_with_reader.litematic) for Litematica
-- **To start:** RUN is already on. Set the number to 0 and press GO. When the BUSY lamp goes off, send cart 1, and so on up to 7.
+- **To start:** RUN and FAST are off in this file. Turn RUN on, set the number to 0 and press GO. When the BUSY lamp goes off, send cart 1, and so on up to 7.
 
 The picture above shows an earlier sample text. The carts in the download hold a text about the drive itself, one topic per cart:
 
@@ -44,7 +44,8 @@ The picture above shows an earlier sample text. The carts in the download hold a
 
 1. Load the file in Litematica, in creative mode in a single-player world. On a server the mod may paste through commands, which leave out the discs.
 2. Place it in empty air, above the ground. **Do not rotate or mirror it**, or some carts will not find their way home.
-3. Stay near while it runs, with simulation distance 8 or more. The whole build has to stay loaded while carts are out.
+3. Turn on RUN or FAST after pasting. Both are off in the files, and nothing is read until one of them is on.
+4. Stay near while it runs, with simulation distance 8 or more. The whole build has to stay loaded while carts are out.
 
 ## Controls
 
@@ -61,7 +62,7 @@ Both builds have the same controls. Positions are (x, y, z) from the west, lowes
 | HOLD lever | (98, 9, 41) | Keeps returning carts in the queue |
 | ONE button | (101, 9, 44) | With HOLD on, releases one cart |
 
-If the shulker boxes do not drop into the dispensers, RUN and FAST are both off.
+If the shulker boxes do not drop into the dispensers, RUN and FAST are both off. Turn one of them on.
 
 ## How it works
 
