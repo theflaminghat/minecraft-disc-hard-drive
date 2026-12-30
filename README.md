@@ -36,7 +36,7 @@ Use this one to see the data. Every disc sets three dots of the screen, one abov
 - **Download:** [hard_drive_with_reader.litematic](downloads/hard_drive_with_reader.litematic) for Litematica
 - **To start:** RUN is already on. Set the number to 0 and press GO. When the BUSY lamp goes off, send cart 1, and so on up to 7.
 
-The carts come loaded with a text about the drive itself, one topic per cart:
+The picture above shows an earlier sample text. The carts in the download hold a text about the drive itself, one topic per cart:
 
 ![The text on the eight carts](images/screen_text.png)
 
